@@ -7,13 +7,13 @@ Speech recognition application using audio inputs and the SpeechRecognition Pyth
 - Developed audio transcription using the SpeechRecognition library.
 - Separated speech recognition from application and client interfaces.
 
-## Architecture / workflow
+## Workflow
 
 ```text
 Audio input → speech recognition backend → transcription → application response
 ```
 
-## Advantages and trade-offs
+## Audio processing considerations
 
 Transcription quality depends on the recognition backend and audio quality. Handle audio with appropriate consent and privacy controls.
 
