@@ -2,11 +2,10 @@
 
 Speech recognition application using audio inputs and the SpeechRecognition Python library.
 
-**Status:** Application prototype.
+## Implemented capabilities
 
-## Problem and approach
-
-Separates audio handling from speech recognition and presents a simple application interface.
+- Developed audio transcription using the SpeechRecognition library.
+- Separated speech recognition from application and client interfaces.
 
 ## Architecture / workflow
 
@@ -16,8 +15,6 @@ Audio input → speech recognition backend → transcription → application res
 
 ## Advantages and trade-offs
 
-Separates audio handling from speech recognition and presents a simple application interface.
-
 Transcription quality depends on the recognition backend and audio quality. Handle audio with appropriate consent and privacy controls.
 
 ## Repository structure
@@ -26,4 +23,4 @@ Transcription quality depends on the recognition backend and audio quality. Hand
 
 ## Installation and usage
 
-Review the historical requirements and `howtorun.txt`; configure any backend credentials and use compatible audio formats.
+Review the requirements and `howtorun.txt`; configure any backend credentials and use compatible audio formats.
